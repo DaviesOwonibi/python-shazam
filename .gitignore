@@ -1,0 +1,9 @@
+imports.txt
+profile.txt
+shazam.db
+noisy.wav
+
+/song_clips/
+/songs_folder/
+
+__pycache__/
