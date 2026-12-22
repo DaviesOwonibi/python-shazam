@@ -2,8 +2,10 @@ imports.txt
 profile.txt
 shazam.db
 noisy.wav
+benchmark.py
 
 /song_clips/
 /songs_folder/
+/download_songs/
 
 __pycache__/
